@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+/* @variant dark (&:where(.dark, .dark *)); <body class="dark">  */
+/* @variant dark (&:where([data-theme="dark"], [data-theme="dark"] *); <body data-theme="dark">  */
+
+*{
+    font-family: "Manrope", sans-serif;
+    font-weight: 500;
+    cursor: none;
+}
+
+@theme {
+    --color-primary: #5044E5
+}
